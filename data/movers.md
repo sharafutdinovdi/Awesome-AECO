@@ -1,26 +1,31 @@
 # Awesome AECO — Weekly Movers & Shakers
 
-*Generated: `2026-11-30T20:02:51Z` · Entries: **240** · GitHub Repos: **218** · Categories: **15***
+*Generated: `2026-12-07T20:38:12Z` · Entries: **240** · GitHub Repos: **218** · Categories: **15***
 
 ## Fastest-Growing Repositories
 
-1. **[GeoLibre](https://github.com/opengeos/GeoLibre)** (`+150` stars → `9,153` total) — *GIS & Mapping* · TypeScript · MIT
-   Cloud-native GIS platform that runs in the browser, on desktop and mobile, and inside Jupyter notebooks.
-2. **[Home Assistant](https://github.com/home-assistant/core)** (`+49` stars → `92,567` total) — *IoT & Smart Buildings* · Python · Apache-2.0
-   Platform for smart home automation and IoT device integration with a focus on local control and privacy.
-3. **[OpenProject](https://github.com/opf/openproject)** (`+38` stars → `17,879` total) — *Project Management* · Ruby · GPL-3.0
-   Collaborative project management tool with Gantt charts, Agile workflows, and BIM integration.
-4. **[P&ID to Knowledge Graph](https://github.com/ScottDuncanAI/PID-to-Knowledge-Graph)** (`+36` stars → `491` total) — *AI & Automation for AECO* · Python · MIT
-   Claude Code skill and Python toolkit that extracts equipment, piping topology, ISA-5.1 instruments and control loops from digital or scanned P&ID and PFD PDFs into a DEXPI-aligned knowledge graph in JSON and DuckDB.
-5. **[FreeCAD](https://github.com/FreeCAD/FreeCAD)** (`+35` stars → `35,906` total) — *CAD (Computer-Aided Design)* · C++ · LGPL-2.1
+1. **[FreeCAD](https://github.com/FreeCAD/FreeCAD)** (`+371` stars → `36,277` total) — *CAD (Computer-Aided Design)* · C++ · LGPL-2.1
    Free, open-source parametric 3D CAD modeler with a modular architecture. Includes an Arch Workbench for BIM and supports exporting to IFC, DWG, and STEP.
-6. **[Pascal Editor](https://github.com/pascalorg/editor)** (`+33` stars → `25,904` total) — *CAD (Computer-Aided Design)* · TypeScript · MIT
+2. **[ArchLang](https://github.com/ChanMeng666/archlang)** (`+225` stars → `322` total) — *CAD (Computer-Aided Design)* · TypeScript · MIT
+   Open-source (MIT) DSL for floor plans that compiles `.arch` source to SVG, DXF and PDF with linting and geometric validation, and reads a plan back as rooms, areas, adjacency and an access graph without rendering an image.
+3. **[Home Assistant](https://github.com/home-assistant/core)** (`+210` stars → `92,777` total) — *IoT & Smart Buildings* · Python · Apache-2.0
+   Platform for smart home automation and IoT device integration with a focus on local control and privacy.
+4. **[OpenProject](https://github.com/opf/openproject)** (`+191` stars → `18,070` total) — *Project Management* · Ruby · GPL-3.0
+   Collaborative project management tool with Gantt charts, Agile workflows, and BIM integration.
+5. **[Pascal Editor](https://github.com/pascalorg/editor)** (`+152` stars → `26,056` total) — *CAD (Computer-Aided Design)* · TypeScript · MIT
    Open-source, local-first 3D building editor built with React Three Fiber and WebGPU. Runs in the browser or from the CLI, and connects AI agents through MCP.
-7. **[Open CAD Studio](https://github.com/HakanSeven12/OpenCADStudio)** (`+20` stars → `4,355` total) — *CAD (Computer-Aided Design)* · Rust · GPL-3.0
+6. **[Open CAD Studio](https://github.com/HakanSeven12/OpenCADStudio)** (`+122` stars → `4,477` total) — *CAD (Computer-Aided Design)* · Rust · GPL-3.0
    Open-source 2D drafting and 3D modeling application for desktop and web, built with Rust, with DWG and DXF support.
-8. **[OpenTakeoff](https://github.com/Kentucky-ai/opentakeoff)** (`+13` stars → `958` total) — *Cost Estimation & Quantity Takeoff* · TypeScript · AGPL-3.0
+7. **[GeoLibre](https://github.com/opengeos/GeoLibre)** (`+118` stars → `9,271` total) — *GIS & Mapping* · TypeScript · MIT
+   Cloud-native GIS platform that runs in the browser, on desktop and mobile, and inside Jupyter notebooks.
+8. **[OpenTakeoff](https://github.com/Kentucky-ai/opentakeoff)** (`+106` stars → `1,064` total) — *Cost Estimation & Quantity Takeoff* · Python · —
    Open-source PDF takeoff tool for measuring quantities off construction drawings, usable from a browser canvas or driven by AI agents through an MCP server.
-9. **[OpenSCAD](https://github.com/openscad/openscad)** (`+12` stars → `10,772` total) — *CAD (Computer-Aided Design)* · C++ · —
-   "The Programmer's Solid 3D CAD Modeller." Users create 3D models by writing scripts that define primitives and boolean operations.
-10. **[QGIS](https://github.com/qgis/QGIS)** (`+12` stars → `14,918` total) — *GIS & Mapping* · C++ · GPL-2.0
-   Free, open-source GIS for viewing, editing, and analyzing geospatial data.
+9. **[BlenderGIS](https://github.com/domlysz/BlenderGIS)** (`+101` stars → `9,814` total) — *GIS & Mapping* · Python · GPL-3.0
+   Blender addon to make the bridge between Blender's 3D data and 2D geographic data.
+10. **[OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP)** (`+69` stars → `1,597` total) — *Cost Estimation & Quantity Takeoff* · TypeScript · AGPL-3.0
+   Self-hosted construction ERP with BOQ and cost databases, PDF/CAD/BIM quantity takeoff, estimating, and 4D/5D scheduling.
+
+## GitHub API Fetch Errors
+
+- **[Construction R-value Calculator](https://github.com/qq624444359/NZ-Construction-R-Value)** (`qq624444359/NZ-Construction-R-Value`): `HTTP 404`
+- **[Concrete Estimator Hub Calculators](https://github.com/xuhp630-bot/concrete-estimator-hub-calculators)** (`xuhp630-bot/concrete-estimator-hub-calculators`): `HTTP 404`
